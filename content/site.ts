@@ -35,7 +35,7 @@ export const profile = {
   /** Optional second photo for the About page. Leave empty ('') to reuse the portrait. */
   aboutPhoto: '/images/portrait/at-work.jpg',
   /** Your live site address, used for SEO and share previews. */
-  siteUrl: 'https://signature-portfolio.vercel.app',
+  siteUrl: 'https://signature-by-jaydev.vercel.app',
 }
 
 export const socials: { label: string; href: string; icon: SocialIcon }[] = [
